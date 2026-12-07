@@ -1,0 +1,23 @@
+
+<html>
+<body>
+<h2>Student Mark List</h2>
+<table border="1">
+<tr>
+    <th>Name</th>
+    <th>Subject</th>
+    <th>Marks</th>
+</tr>
+<tr>
+    <td>Dhanusha</td>
+    <td>English</td>
+    <td>90</td>
+</tr>
+<tr>
+    <td>Priya</td>
+    <td>Maths</td>
+    <td>85</td>
+</tr>
+</table>
+</body>
+</html>
